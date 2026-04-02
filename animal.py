@@ -1,5 +1,5 @@
 # Author: Teagan
-# GitHub username: chapmtea
+# GitHub username: chapmtea-d-f-a
 # Date: 4/1/2026
 # Description: Asks the user for their favorite animal and then
 #              prints out that that is their favorite animal
